@@ -2,10 +2,10 @@
   "schema_version": 1,
   "announcements": [
     {
-      "id": "downgo-5-coming-soon-2026-12-15",
+      "id": "downgo-5-coming-soon-2026-12-19",
       "enabled": true,
       "type": "release",
-      "type_label": "COMING DECEMBER 15 · MAJOR UPDATE",
+      "type_label": "COMING DECEMBER 19 · MAJOR UPDATE",
       "title": "DownGo 5 is Coming Soon — Smaller, Faster & Smarter",
       "message": "Re-engineered with a Python + Rust hybrid engine, DownGo 5 drops the app size from ~300 MB down to just 12 MB while scaling up to 240 parallel & dynamic connections. Featuring a built-in AI Agent & MCP automation system, with nearly 85% of all features unlocked in the Free version. Launching December 15.",
       "button_text": "Learn more",
