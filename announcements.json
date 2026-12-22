@@ -2,16 +2,17 @@
   "schema_version": 1,
   "announcements": [
     {
-      "id": "downgo-5-coming-soon-2026-12-19",
+      "id": "downgo-5-testing-update-2026-12-31",
       "enabled": true,
       "type": "release",
-      "type_label": "COMING DECEMBER 19 · MAJOR UPDATE",
-      "title": "DownGo 5 is Coming Soon — Smaller, Faster & Smarter",
-      "message": "Re-engineered with a Python + Rust hybrid engine, DownGo 5 drops the app size from ~300 MB down to just 12 MB while scaling up to 240 parallel & dynamic connections. Featuring a built-in AI Agent & MCP automation system, with nearly 85% of all features unlocked in the Free version. Launching December 19.",
+      "type_label": "NEW LAUNCH DATE: DECEMBER 31 · FINAL TESTING",
+      "title": "DownGo 5 is in Final Testing — Launching December 31",
+      "message": "We originally aimed for December 19, but our team is taking a little extra time for final testing to make sure everything runs smoothly. Re-engineered with a Python + Rust hybrid engine, DownGo 5 drops the app size from ~300 MB down to just 12 MB with up to 240 parallel & dynamic connections, a built-in AI Agent & MCP system, and nearly 85% of features unlocked for free. The update goes live on December 31.",
       "button_text": "Learn more",
       "url": "https://downgo.online",
-      "release_date": "2026-12-19",
+      "release_date": "2026-12-31",
       "highlights": [
+        "Final QA & stability testing underway",
         "Python + Rust hybrid engine",
         "12 MB ultra-lightweight size (down from ~300 MB)",
         "240 parallel & dynamic connections",
